@@ -1,0 +1,430 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Ajith Kumar A — Full Stack Developer, Python Engineer & AWS Certified Cloud Practitioner based in Chennai, India." />
+  <meta name="author" content="Ajith Kumar A S" />
+  <meta name="theme-color" content="#0A0B12" />
+
+  <!-- Open Graph -->
+  <meta property="og:title" content="Ajith Kumar A — Full Stack Developer" />
+  <meta property="og:description" content="Python · Flask · AWS · AI/ML. Building scalable applications and solving real-world problems." />
+  <meta property="og:type" content="website" />
+  <meta property="og:image" content="assets/profile.jpg" />
+
+  <title>Ajith Kumar A — Full Stack Developer</title>
+
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet" />
+
+  <link rel="stylesheet" href="style.css" />
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90' font-family='monospace'>%E2%9C%A6</text></svg>" />
+</head>
+<body>
+
+  <!-- ============ PRELOADER ============ -->
+  <div class="preloader" id="preloader" aria-hidden="true">
+    <div class="preloader__inner">
+      <div class="preloader__ring"></div>
+      <div class="preloader__mono">AK<span>_</span></div>
+    </div>
+  </div>
+
+  <!-- ============ AURORA BACKGROUND ============ -->
+  <div class="aurora" aria-hidden="true">
+    <span class="aurora__blob aurora__blob--1"></span>
+    <span class="aurora__blob aurora__blob--2"></span>
+    <span class="aurora__blob aurora__blob--3"></span>
+    <div class="aurora__grid"></div>
+  </div>
+
+  <!-- ============ SCROLL PROGRESS ============ -->
+  <div class="scroll-progress" id="scrollProgress" aria-hidden="true"></div>
+
+  <!-- ============ NAVBAR ============ -->
+  <header class="nav" id="nav">
+    <div class="container nav__inner">
+      <a href="#home" class="nav__brand" aria-label="Home">
+        <span class="nav__brand-mark">AK</span>
+        <span class="nav__brand-text">Ajith&nbsp;Kumar</span>
+      </a>
+
+      <nav class="nav__menu" id="navMenu" aria-label="Primary">
+        <a href="#home"    class="nav__link is-active">Home</a>
+        <a href="#about"   class="nav__link">About</a>
+        <a href="#skills"  class="nav__link">Skills</a>
+        <a href="#projects" class="nav__link">Projects</a>
+        <a href="#certifications" class="nav__link">Certs</a>
+        <a href="#github"  class="nav__link">GitHub</a>
+        <a href="#contact" class="nav__link">Contact</a>
+      </nav>
+
+      <div class="nav__actions">
+        <button class="theme-toggle" id="themeToggle" aria-label="Switch theme" title="Switch theme">
+          <svg class="theme-toggle__sun" viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v3M12 19v3M2 12h3M19 12h3M4.9 4.9l2.1 2.1M17 17l2.1 2.1M19.1 4.9L17 7M7 17l-2.1 2.1"/></svg>
+          <svg class="theme-toggle__moon" viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8Z"/></svg>
+        </button>
+
+        <a href="https://drive.google.com/file/d/1ZBRa98krd6GxaeE2HvgriZg-fUaMpl3n/view"
+   class="btn btn--ghost btn--sm nav__resume"
+   target="_blank">
+   Resume
+</a>
+        <button class="nav__burger" id="navBurger" aria-label="Open menu" aria-expanded="false" aria-controls="navMenu">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- ============ HERO / HOME ============ -->
+    <section class="hero section" id="home">
+      <div class="container hero__inner">
+        <div class="hero__copy reveal">
+          <p class="eyebrow">// based in Chennai, India</p>
+          <h1 class="hero__name">Ajith&nbsp;Kumar&nbsp;A</h1>
+          <h2 class="hero__role">
+            <span class="hero__static">I build </span>
+            <span class="typed" id="typed"></span><span class="caret">|</span>
+          </h2>
+          <p class="hero__bio">
+            Results-oriented Full Stack Developer with hands-on experience in Python, Flask,
+            AWS, MySQL and REST APIs — passionate about shipping scalable products and
+            integrating AI/ML into real-world tools.
+          </p>
+
+          <div class="hero__cta">
+            <a href="#projects" class="btn btn--primary">View my work</a>
+            <a href="#contact" class="btn btn--ghost">Get in touch</a>
+          </div>
+
+          <ul class="hero__socials" aria-label="Social links">
+            <li><a href="https://github.com/Ajithkumar1502" target="_blank" rel="noopener" aria-label="GitHub">
+              <svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path d="M12 .5a12 12 0 0 0-3.8 23.4c.6.1.8-.3.8-.6v-2c-3.3.7-4-1.6-4-1.6-.6-1.4-1.3-1.8-1.3-1.8-1-.7.1-.7.1-.7 1.2 0 1.8 1.2 1.8 1.2 1 1.8 2.8 1.3 3.5 1 0-.8.4-1.3.7-1.6-2.7-.3-5.5-1.3-5.5-5.9 0-1.3.5-2.4 1.2-3.2 0-.4-.5-1.6.2-3.2 0 0 1-.3 3.3 1.2a11.5 11.5 0 0 1 6 0C17.3 4.7 18.3 5 18.3 5c.7 1.6.2 2.8.1 3.2.8.8 1.2 1.9 1.2 3.2 0 4.6-2.8 5.6-5.5 5.9.4.4.8 1.1.8 2.2v3.3c0 .3.2.7.8.6A12 12 0 0 0 12 .5Z"/></svg>
+            </a></li>
+            <li><a href="https://linkedin.com/in/asajith" target="_blank" rel="noopener" aria-label="LinkedIn">
+              <svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path d="M4.98 3.5a2.5 2.5 0 1 1 0 5 2.5 2.5 0 0 1 0-5ZM3 9h4v12H3V9Zm6 0h3.8v1.7h.1c.5-1 1.8-2 3.7-2 4 0 4.7 2.6 4.7 6V21h-4v-5.3c0-1.3 0-2.9-1.8-2.9s-2 1.4-2 2.8V21H9V9Z"/></svg>
+            </a></li>
+            <li><a href="mailto:ajithkumar.workas@gmail.com" aria-label="Email">
+              <svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path d="M3 5h18a1 1 0 0 1 1 1v12a1 1 0 0 1-1 1H3a1 1 0 0 1-1-1V6a1 1 0 0 1 1-1Zm9 7L4 7v1l8 5 8-5V7l-8 5Z"/></svg>
+            </a></li>
+          </ul>
+        </div>
+
+        <div class="hero__visual reveal" data-reveal-delay="120">
+  <div class="hero__frame">
+    <div class="hero__ring"></div>
+
+    <img
+      src="profile.jpg"
+      alt="Ajith Kumar"
+      class="hero__photo"
+    />
+
+    <span class="hero__badge">
+      <span class="hero__badge-dot"></span>
+      Open to work
+    </span>
+  </div>
+</div>
+
+      <a href="#about" class="hero__scroll" aria-label="Scroll to about">
+        <span class="hero__scroll-line"></span> scroll
+      </a>
+    </section>
+
+    <!-- ============ ABOUT ============ -->
+    <section class="section" id="about">
+      <div class="container">
+        <div class="section__head reveal">
+          <p class="eyebrow"> 01 — about</p>
+          <h2 class="section__title">A developer who likes shipping.</h2>
+        </div>
+
+        <div class="about">
+          <div class="about__lead reveal">
+            <p>
+              I'm a Full Stack Developer based in Chennai, focused on Python back-ends and
+              cloud-native delivery. I enjoy taking an idea from a messy first sketch to a
+              deployed, monitored application — APIs, databases, infra and all.
+            </p>
+            <p>
+              My final-year work in computer vision (CNN &amp; Faster R-CNN for assistive
+              tech) got me hooked on AI/ML, and I've kept that thread running through my
+              side projects. AWS Certified Cloud Practitioner, comfortable across the
+              EC2 / S3 / Lambda toolkit.
+            </p>
+          </div>
+
+          <ul class="about__facts">
+            <li class="about__fact reveal" data-reveal-delay="40">
+              <span class="about__fact-num" data-count="7">0</span>
+              <span class="about__fact-label">Projects built</span>
+            </li>
+            <li class="about__fact reveal" data-reveal-delay="80">
+              <span class="about__fact-num" data-count="3">0</span>
+              <span class="about__fact-label">Certifications</span>
+            </li>
+            <li class="about__fact reveal" data-reveal-delay="120">
+              <span class="about__fact-num" data-count="92" data-suffix="%">0</span>
+              <span class="about__fact-label">Model accuracy (CV project)</span>
+            </li>
+            <li class="about__fact reveal" data-reveal-delay="160">
+              <span class="about__fact-num" data-count="1">0</span>
+              <span class="about__fact-label">Internship shipped</span>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ SKILLS ============ -->
+    <section class="section" id="skills">
+      <div class="container">
+        <div class="section__head reveal">
+          <p class="eyebrow"> 02 — skills</p>
+          <h2 class="section__title">Tools I reach for.</h2>
+        </div>
+
+        <div class="skills">
+          <!-- Core skill bars -->
+          <div class="skills__bars reveal">
+            <div class="skillbar" data-level="90">
+              <div class="skillbar__top"><span>Python</span><span class="skillbar__pct">90%</span></div>
+              <div class="skillbar__track"><span class="skillbar__fill"></span></div>
+            </div>
+            <div class="skillbar" data-level="85">
+              <div class="skillbar__top"><span>Flask / Django</span><span class="skillbar__pct">85%</span></div>
+              <div class="skillbar__track"><span class="skillbar__fill"></span></div>
+            </div>
+            <div class="skillbar" data-level="80">
+              <div class="skillbar__top"><span>AWS Cloud</span><span class="skillbar__pct">80%</span></div>
+              <div class="skillbar__track"><span class="skillbar__fill"></span></div>
+            </div>
+            <div class="skillbar" data-level="82">
+              <div class="skillbar__top"><span>SQL / MySQL</span><span class="skillbar__pct">82%</span></div>
+              <div class="skillbar__track"><span class="skillbar__fill"></span></div>
+            </div>
+            <div class="skillbar" data-level="75">
+              <div class="skillbar__top"><span>JavaScript / Web</span><span class="skillbar__pct">75%</span></div>
+              <div class="skillbar__track"><span class="skillbar__fill"></span></div>
+            </div>
+            <div class="skillbar" data-level="70">
+              <div class="skillbar__top"><span>AI / ML &amp; OpenCV</span><span class="skillbar__pct">70%</span></div>
+              <div class="skillbar__track"><span class="skillbar__fill"></span></div>
+            </div>
+          </div>
+
+          <!-- Grouped tech chips -->
+          <div class="skills__groups">
+            <div class="skillgroup reveal" data-reveal-delay="40">
+              <h3 class="skillgroup__title">Languages</h3>
+              <ul class="chips"><li>Python</li><li>HTML5</li><li>CSS3</li><li>JavaScript</li><li>SQL</li></ul>
+            </div>
+            <div class="skillgroup reveal" data-reveal-delay="80">
+              <h3 class="skillgroup__title">Frameworks</h3>
+              <ul class="chips"><li>Flask</li><li>Django</li><li>REST API</li></ul>
+            </div>
+            <div class="skillgroup reveal" data-reveal-delay="120">
+              <h3 class="skillgroup__title">Databases</h3>
+              <ul class="chips"><li>MySQL</li><li>SQLite</li></ul>
+            </div>
+            <div class="skillgroup reveal" data-reveal-delay="160">
+              <h3 class="skillgroup__title">Cloud &amp; DevOps</h3>
+              <ul class="chips"><li>EC2</li><li>S3</li><li>IAM</li><li>Lambda</li><li>VPC</li><li>CloudWatch</li></ul>
+            </div>
+            <div class="skillgroup reveal" data-reveal-delay="200">
+              <h3 class="skillgroup__title">AI / ML</h3>
+              <ul class="chips"><li>Machine Learning</li><li>CNN</li><li>Faster R-CNN</li><li>OpenCV</li></ul>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ EXPERIENCE & EDUCATION TIMELINE ============ -->
+    <section class="section" id="experience">
+      <div class="container">
+        <div class="section__head reveal">
+          <p class="eyebrow">03 — timeline</p>
+          <h2 class="section__title">Experience &amp; education.</h2>
+        </div>
+
+        <ol class="timeline">
+          <li class="timeline__item reveal">
+            <div class="timeline__dot"></div>
+            <div class="timeline__card">
+              <span class="timeline__date">Jan 2025 — Apr 2025</span>
+              <h3 class="timeline__role">Web App Developer Intern</h3>
+              <p class="timeline__org">Thirumoolar IT Solutions Pvt Ltd</p>
+              <ul class="timeline__points">
+                <li>Built 3+ web/mobile modules with Flask &amp; React, cutting delivery time ~15% via reusable components.</li>
+                <li>Developed REST APIs bridging the frontend and MySQL; resolved 20+ production bugs, trimming backlog 40%.</li>
+                <li>Worked in Agile — daily stand-ups, sprint planning and code reviews with direct client communication.</li>
+              </ul>
+            </div>
+          </li>
+
+          <li class="timeline__item reveal" data-reveal-delay="80">
+            <div class="timeline__dot"></div>
+            <div class="timeline__card">
+              <span class="timeline__date">Aug 2019 — Jun 2023</span>
+              <h3 class="timeline__role">B.E. Computer Science &amp; Engineering</h3>
+              <p class="timeline__org">Unnamalai Institute of Technology · CGPA 7.54 / 10</p>
+              <ul class="timeline__points">
+                <li>Coursework: Data Structures, DBMS, Computer Networks, Machine Learning, Cloud Computing.</li>
+                <li>Final-year project: AI-powered assistive smart glasses using CNN &amp; Faster R-CNN.</li>
+              </ul>
+            </div>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- ============ PROJECTS ============ -->
+    <section class="section" id="projects">
+      <div class="container">
+        <div class="section__head section__head--split reveal">
+          <div>
+            <p class="eyebrow"> 04 — work</p>
+            <h2 class="section__title">
+              Selected projects
+              <span class="section__count" id="projectCount">0</span>
+            </h2>
+          </div>
+          <p class="section__note">Newest first. Filter by stack.</p>
+        </div>
+
+        <!-- Filters are generated by script.js from project categories -->
+        <div class="filters reveal" id="projectFilters" role="tablist" aria-label="Filter projects"></div>
+
+        <!-- Cards are rendered by script.js from the projects[] data source -->
+        <div class="projects" id="projectGrid"></div>
+      </div>
+    </section>
+
+    <!-- ============ CERTIFICATIONS ============ -->
+    <section class="section" id="certifications">
+      <div class="container">
+        <div class="section__head reveal">
+          <p class="eyebrow"> 05 — credentials</p>
+          <h2 class="section__title">Certifications.</h2>
+        </div>
+
+        <div class="certs">
+          <article class="cert reveal">
+            <div class="cert__icon" aria-hidden="true">☁</div>
+            <h3 class="cert__title">AWS Certified Cloud Practitioner</h3>
+            <p class="cert__issuer">Cultus Education and Technology · 2025</p>
+          </article>
+          <article class="cert reveal" data-reveal-delay="60">
+            <div class="cert__icon" aria-hidden="true">🐍</div>
+            <h3 class="cert__title">Python Programming</h3>
+            <p class="cert__issuer">Scaler Academy · 2023</p>
+          </article>
+          <article class="cert reveal" data-reveal-delay="120">
+            <div class="cert__icon" aria-hidden="true">🛰</div>
+            <h3 class="cert__title">AI/ML Geodata Analysis</h3>
+            <p class="cert__issuer">ISRO · 2023</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ GITHUB STATISTICS ============ -->
+    <section class="section" id="github">
+      <div class="container">
+        <div class="section__head reveal">
+          <p class="eyebrow"> 06 — activity</p>
+          <h2 class="section__title">GitHub statistics.</h2>
+        </div>
+
+        <div class="ghstats reveal">
+          <img class="ghstats__card"
+               src="https://github-readme-stats.vercel.app/api?username=Ajithkumar1502&show_icons=true&hide_border=true&bg_color=12141F&title_color=7C5CFF&icon_color=22D3EE&text_color=ECEDF5&ring_color=7C5CFF"
+               alt="Ajith Kumar's GitHub stats" loading="lazy" />
+          <img class="ghstats__card"
+               src="https://github-readme-stats.vercel.app/api/top-langs/?username=Ajithkumar1502&layout=compact&hide_border=true&bg_color=12141F&title_color=7C5CFF&text_color=ECEDF5"
+               alt="Most used languages" loading="lazy" />
+          <img class="ghstats__streak"
+               src="https://streak-stats.demolab.com?user=Ajithkumar1502&hide_border=true&background=12141F&stroke=1A1D2B&ring=7C5CFF&fire=FF6B9D&currStreakLabel=22D3EE&sideLabels=ECEDF5&dates=8A90A6&currStreakNum=ECEDF5&sideNums=ECEDF5"
+               alt="GitHub contribution streak" loading="lazy" />
+        </div>
+        <p class="ghstats__link">
+          <a href="https://github.com/Ajithkumar1502" target="_blank" rel="noopener" class="btn btn--ghost btn--sm">Visit full profile →</a>
+        </p>
+      </div>
+    </section>
+
+    <!-- ============ CONTACT ============ -->
+    <section class="section" id="contact">
+      <div class="container">
+        <div class="section__head reveal">
+          <p class="eyebrow"> 07 — say hello</p>
+          <h2 class="section__title">Let's build something.</h2>
+        </div>
+
+        <div class="contact">
+          <div class="contact__info reveal">
+            <p class="contact__pitch">
+              Have a role, a project, or just a question? Drop a message and I'll get
+              back to you. I'm currently open to full-time and freelance work.
+            </p>
+            <ul class="contact__list">
+              <li><span>Email</span><a href="mailto:ajithkumar.workas@gmail.com">ajithkumar.workas@gmail.com</a></li>
+              <li><span>Phone</span><a href="tel:+919629979852">+91 96299 79852</a></li>
+              <li><span>Location</span><p>Chennai, India</p></li>
+              <li><span>GitHub</span><a href="https://github.com/Ajithkumar1502" target="_blank" rel="noopener">@Ajithkumar1502</a></li>
+              <li><span>LinkedIn</span><a href="https://linkedin.com/in/asajith" target="_blank" rel="noopener">in/asajith</a></li>
+            </ul>
+          </div>
+
+          <form class="contact__form reveal" id="contactForm" data-reveal-delay="80" novalidate>
+            <div class="field">
+              <label for="cf-name">Name</label>
+              <input type="text" id="cf-name" name="name" placeholder="Your name" required />
+              <small class="field__error" data-for="name"></small>
+            </div>
+            <div class="field">
+              <label for="cf-email">Email</label>
+              <input type="email" id="cf-email" name="email" placeholder="you@example.com" required />
+              <small class="field__error" data-for="email"></small>
+            </div>
+            <div class="field">
+              <label for="cf-message">Message</label>
+              <textarea id="cf-message" name="message" rows="5" placeholder="Tell me about it…" required></textarea>
+              <small class="field__error" data-for="message"></small>
+            </div>
+            <button type="submit" class="btn btn--primary btn--full">Send message</button>
+            <p class="contact__status" id="contactStatus" role="status" aria-live="polite"></p>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ============ FOOTER ============ -->
+  <footer class="footer">
+    <div class="container footer__inner">
+      <a href="#home" class="footer__brand"><span>AK</span> Ajith Kumar A</a>
+      <p class="footer__copy">© <span id="year"></span> Ajith Kumar A · Built with HTML, CSS &amp; vanilla JS.</p>
+      <ul class="footer__socials">
+        <li><a href="https://github.com/Ajithkumar1502" target="_blank" rel="noopener">GitHub</a></li>
+        <li><a href="https://linkedin.com/in/asajith" target="_blank" rel="noopener">LinkedIn</a></li>
+        <li><a href="mailto:ajithkumar.workas@gmail.com">Email</a></li>
+      </ul>
+    </div>
+  </footer>
+
+  <!-- ============ BACK TO TOP ============ -->
+  <button class="to-top" id="toTop" aria-label="Back to top" title="Back to top">
+    <svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path d="M12 5l-7 7h4v7h6v-7h4z"/></svg>
+  </button>
+
+  <script src="script.js"></script>
+</body>
+</html>
